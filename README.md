@@ -2,7 +2,6 @@
 
 Sorting Composite Quantile Regression Neural Network (SCQRNN) implemented in PyTorch.
 
-
 ### 1. Clone the repository
 
 ```bash
