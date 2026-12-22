@@ -1,6 +1,4 @@
-<div style="text-align: center;">
-  <img src="https://capsule-render.vercel.app/api?type=transparent&fontColor=0047AB&text=SCQRNN&height=120&fontSize=90">
-</div>
+# scqrnn
 
 Sorting Composite Quantile Regression Neural Network (SCQRNN) implemented in PyTorch.
 
